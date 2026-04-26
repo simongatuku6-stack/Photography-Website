@@ -1,0 +1,52 @@
+body {
+    font-family: Arial;
+    background-color: rgb(239, 236, 243);
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+section {
+    background-color: rgb(18, 174, 166);
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid gray;
+}
+
+#Welcome {
+    background-color: #13a959;
+}
+
+h2 {
+    color: rgb(238, 238, 243);
+}
+
+img {
+    border: 2px solid black;
+}
+#images {
+    border-radius: 50%;
+}
+
+button {
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+
+button:hover {
+    background-color: gray;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: black;
+    color: white;
+}
